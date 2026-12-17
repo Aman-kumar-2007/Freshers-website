@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BATCH OF 2026 — STARLIT FRESHERS GALA | The Raj Palace</title>
+  <title>BATCH OF 2026 — STARLIT FRESHERS GALA</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -295,13 +295,13 @@
         </div>
         <div>
           <span class="font-cinzel text-xs sm:text-sm tracking-[0.26em] text-ivory font-bold block">BATCH OF 2026</span>
-          <span class="text-[9px] sm:text-[10px] tracking-[0.3em] text-gold uppercase block">Starlit Freshers Gala • The Raj Palace</span>
+          <span class="text-[9px] sm:text-[10px] tracking-[0.3em] text-gold uppercase block">Starlit Freshers Gala</span>
         </div>
       </a>
 
       <!-- Desktop Links -->
       <nav class="hidden lg:flex items-center gap-6 text-[11px] tracking-[0.22em] uppercase text-ivory/80 font-medium">
-        <a href="#raj-palace" class="hover:text-gold transition">The Raj Palace</a>
+        <a href="#raj-palace" class="hover:text-gold transition">Venues</a>
         <a href="#archives" class="hover:text-gold transition">Old Freshers</a>
         <a href="#vip-pass" class="hover:text-gold transition">Batch '26 Pass</a>
       </nav>
@@ -352,7 +352,7 @@
           <button onclick="setAtmosphereMode('sapphire')" class="px-2.5 py-1 rounded-lg bg-sapphire/30 border border-sapphire/50 text-[9px] text-sky-200">Sapphire</button>
         </div>
       </div>
-      <a href="#raj-palace" class="block py-1.5 text-ivory hover:text-gold">01. The Raj Palace Cinema</a>
+      <a href="#raj-palace" class="block py-1.5 text-ivory hover:text-gold">01. Explore Venues</a>
       <a href="#archives" class="block py-1.5 text-ivory hover:text-gold">03. Past Freshers Wall</a>
       <a href="#vip-pass" class="block py-2.5 text-center rounded-xl btn-royal-gold">Mint Batch '26 VIP Pass</a>
     </div>
@@ -367,7 +367,7 @@
     <div class="flex items-center gap-2 text-[10px] uppercase tracking-widest text-ivory/75">
       <a href="#hero" class="hover:text-gold transition">Top</a>
       <span class="text-gold/30">•</span>
-      <a href="#raj-palace" class="hover:text-gold transition">Palace</a>
+      <a href="#raj-palace" class="hover:text-gold transition">Venues</a>
       <span class="text-gold/30">•</span>
       <a href="#vip-pass" class="hover:text-gold transition">Pass</a>
     </div>
@@ -405,7 +405,7 @@
           <!-- Floating 3D Glass Badges Row -->
           <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
             <span id="hero-venue-name" class="px-4 py-1.5 rounded-xl bg-obsidian/75 border border-indigo-400/35 font-cinzel text-[11px] sm:text-xs tracking-[0.24em] text-ivory font-bold uppercase shadow-md">
-              🏛️ LIVE AT THE RAJ PALACE
+              EXPLORE THE VENUE OPTIONS
             </span>
           </div>
 
@@ -436,7 +436,7 @@
           <!-- Action Buttons + Ignite Batch '26 Hype Trigger -->
           <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a href="#raj-palace" class="w-full sm:w-auto px-7 py-4 rounded-2xl btn-royal-gold text-xs flex items-center justify-center gap-2">
-              <span>🏛️ Explore The Raj Palace</span>
+              <span>🏛️ Explore Venues</span>
             </a>
 
             <button id="ignite-hype-btn" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-crimson via-crimson-glow to-crimson border border-gold/65 text-ivory font-bold text-xs uppercase tracking-[0.18em] shadow-[0_0_34px_rgba(217,30,54,0.5)] hover:scale-[1.03] active:scale-95 transition flex items-center justify-center gap-2">
@@ -461,16 +461,22 @@
   <section id="raj-palace" class="relative z-10 py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
       <div>
-        <span class="text-xs uppercase tracking-[0.35em] text-gold block mb-2.5">Batch of 2026 Royal Venue Exhibition</span>
+        <span class="text-xs uppercase tracking-[0.35em] text-gold block mb-2.5">Batch of 2026 Venue Options</span>
         <h2 class="font-decorative text-3xl sm:text-5xl font-bold text-ivory">
-          THE RAJ PALACE — <span class="text-liquid-gold">VENUE GALLERY</span>
+          <span id="venue-heading">THE RAJ PALACE</span> — <span class="text-liquid-gold">VENUE GALLERY</span>
         </h2>
-        <p class="font-editorial italic text-xl text-ivory/80 mt-2 max-w-2xl">
+        <p id="venue-description" class="font-editorial italic text-xl text-ivory/80 mt-2 max-w-2xl">
           Explore The Raj Palace, from its entrance and main hall to the dining area and dance floor.
         </p>
       </div>
 
-      <a href="#venue-info" class="px-4 py-3 rounded-2xl border border-gold/50 bg-obsidian/70 text-gold-light hover:border-gold transition text-xs uppercase tracking-[0.16em]">Venue Info &amp; Schedule</a>
+      <div class="w-full lg:w-80 shrink-0">
+        <label for="venue-select" class="block text-[11px] uppercase tracking-[0.22em] text-gold-light mb-2">Select venue</label>
+        <select id="venue-select" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-gold/55 text-ivory font-semibold text-sm focus:outline-none focus:border-gold" aria-controls="venue-info raj-palace-gallery-grid">
+          <option value="raj">The Raj Palace</option>
+          <option value="rudra">Rudra Farm House</option>
+        </select>
+      </div>
     </div>
 
     <!-- Venue Location & Run-of-Show Glass Banner -->
@@ -482,7 +488,7 @@
         <div>
           <div class="flex flex-wrap items-center gap-2.5">
             <h3 id="card-venue-title" class="font-cinzel text-xl sm:text-2xl font-bold text-ivory">THE RAJ PALACE</h3>
-            <span class="px-3 py-0.5 rounded-full bg-gold/15 border border-gold/40 text-[10px] uppercase tracking-[0.22em] text-gold font-semibold">Official Gala Venue</span>
+            <span class="px-3 py-0.5 rounded-full bg-gold/15 border border-gold/40 text-[10px] uppercase tracking-[0.22em] text-gold font-semibold">Venue Option</span>
           </div>
           <p id="card-venue-address" class="text-xs sm:text-sm text-ivory/75 mt-1">
             Grand Neoclassical Banquet Avenue, Royal Ballroom Wing
@@ -501,7 +507,17 @@
       </div>
     </div>
 
-    <!-- 6-CARD EDITORIAL 3D GLASS PHOTO EXHIBITION GRID -->
+    <!-- Rudra Farm House menu: visible only while browsing Rudra -->
+    <div id="rudra-menu-card" hidden class="glass-3d rounded-3xl p-5 sm:p-7 mb-7">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="font-cinzel text-xl font-bold text-ivory">Food &amp; Beverages</h3>
+          <p class="text-sm text-ivory/70 mt-2">Silver Menu • Browse starters, main course, desserts and more. Final selections are subject to confirmation.</p>
+        </div>
+        <button id="view-menu-btn" type="button" class="px-6 py-3 rounded-xl btn-royal-gold text-xs shrink-0" aria-haspopup="dialog">View Menu</button>
+      </div>
+    </div>
+    <!-- Venue gallery -->
     <div id="raj-palace-gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 reveal">
       <!-- Populated dynamically via JS with venue photographs -->
     </div>
@@ -552,7 +568,7 @@
         <form id="vip-ticket-form" class="space-y-5">
           <div>
             <label class="block text-[11px] uppercase tracking-[0.22em] text-gold-light mb-2">Fresher Full Name (Batch ‘26)</label>
-            <input type="text" id="vip-name-input" maxlength="26" placeholder="e.g. Student Name" class="w-full px-4 py-3 rounded-xl bg-obsidian/85 border border-gold/35 text-ivory text-sm focus:outline-none focus:border-gold" required />
+            <input type="text" id="vip-name-input" maxlength="26" placeholder="e.g. Aarav Sharma" class="w-full px-4 py-3 rounded-xl bg-obsidian/85 border border-gold/35 text-ivory text-sm focus:outline-none focus:border-gold" required />
           </div>
 
           <div>
@@ -592,14 +608,14 @@
                   STARLIT FRESHERS GALA
                 </h3>
                 <span id="ticket-venue-sub" class="text-[11px] uppercase tracking-[0.22em] text-ivory/75 block mt-0.5">
-                  LIVE AT THE RAJ PALACE
+                  VENUE TO BE CONFIRMED
                 </span>
               </div>
               <div class="text-right">
                 <span class="px-3 py-1 rounded-full bg-crimson/50 border border-gold/55 text-[10px] uppercase tracking-[0.25em] text-gold-light font-bold">
                   BATCH ‘26 VIP
                 </span>
-                <span id="ticket-serial" class="block text-[11px] font-mono text-ivory/55 mt-1.5">#RP-2026-VIP</span>
+                <span id="ticket-serial" class="block text-[11px] font-mono text-ivory/55 mt-1.5">#2026-VIP</span>
               </div>
             </div>
 
@@ -621,7 +637,7 @@
               <div>
                 <span class="text-[10px] uppercase tracking-[0.22em] text-ivory/50 block">Venue &amp; Red Carpet</span>
                 <span id="ticket-footer-venue" class="text-xs text-ivory/90 font-medium">
-                  The Raj Palace • Doors Open 6:00 PM
+                  Final venue details to be confirmed
                 </span>
               </div>
               <!-- Faux Metallic Barcode -->
@@ -650,7 +666,7 @@
       STARLIT FRESHERS GALA — BATCH OF 2026
     </p>
     <p class="font-editorial italic text-lg text-ivory/65 mb-5">
-      Hosted at The Raj Palace — An Unforgettable Night of Celebration &amp; Music.
+      An Unforgettable Night of Celebration &amp; Music.
     </p>
     <p class="text-[10px] uppercase tracking-[0.28em] text-ivory/40">
       © 2026 Freshers Organizing Committee • Exclusively Crafted for the Batch of 2026
@@ -658,6 +674,26 @@
   </footer>
 
   </div>
+
+  <dialog id="rudra-menu-dialog" aria-labelledby="rudra-menu-title" style="width:min(94vw,860px);max-height:90vh;margin:auto;padding:0;background:#0d0a10;color:#f5eedf;border:1px solid #b89b54;border-radius:20px;overflow:auto;box-shadow:0 24px 80px #000b">
+    <div class="sticky top-0 z-10 bg-obsidian border-b border-gold/30 p-4 sm:p-5 flex items-center justify-between flex-wrap gap-3">
+      <div><h2 id="rudra-menu-title" class="font-cinzel text-xl font-bold text-gold">Rudra Farm House — Silver Menu</h2>
+      <p class="text-xs text-ivory/70 mt-1">5 menu pages · Proposed catering menu</p></div>
+      <div class="flex gap-2 flex-wrap">
+        <a href="menu/rudra-silver-menu.pdf" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg border border-gold/50 text-gold-light text-xs font-bold">Open PDF ↗</a>
+        <button id="close-menu-btn" type="button" class="px-4 py-2 rounded-lg border border-gold/50 text-gold-light text-xs font-bold" aria-label="Close menu">Close</button>
+      </div>
+    </div>
+    <div class="p-3 sm:p-5 space-y-4">
+      <img src="menu/page-1.jpg" loading="lazy" alt="Silver Menu page 1 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
+      <img src="menu/page-2.jpg" loading="lazy" alt="Silver Menu page 2 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
+      <img src="menu/page-3.jpg" loading="lazy" alt="Silver Menu page 3 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
+      <img src="menu/page-4.jpg" loading="lazy" alt="Silver Menu page 4 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
+      <img src="menu/page-5.jpg" loading="lazy" alt="Silver Menu page 5 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
+      
+    </div>
+  </dialog>
+  <style>#rudra-menu-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(5px)} [hidden]{display:none!important}</style>
 
   <!-- MODAL: HIGH-RES VENUE & ARCHIVE LIGHTBOX VIEWER -->
   <div id="archive-lightbox" class="hidden fixed inset-0 z-50 bg-black/92 backdrop-blur-xl flex items-center justify-center p-4" onclick="closeArchiveLightbox()">
@@ -911,7 +947,6 @@
     // =========================================================
     // 5. THE RAJ PALACE — VENUE PHOTOGRAPHS
     // =========================================================
-    // Custom high-resolution editorial SVG architectural renders matching the exact 6 scenes from The Raj Palace video
     // EDIT HERE: Venue photos and titles. Add images to the images folder.
     const defaultRajPalaceStills = [
   {
@@ -966,14 +1001,156 @@
   }
 ];
 
-    const rajPalaceStills = defaultRajPalaceStills;
+    const rudraFarmStills = [
+  {
+    "id": "rudra-1",
+    "number": "ZONE 01",
+    "tag": "Entrance",
+    "title": "Main Entrance",
+    "desc": "The illuminated main facade and arrival area.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/main-entrance.jpg",
+    "featured": true
+  },
+  {
+    "id": "rudra-2",
+    "number": "ZONE 02",
+    "tag": "Stage",
+    "title": "Main Stage",
+    "desc": "A decorated stage with floral backdrop and seating.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/main-stage.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-3",
+    "number": "ZONE 03",
+    "tag": "Entertainment",
+    "title": "DJ & Dance Floor",
+    "desc": "DJ stage with blue lighting and an illuminated dance floor.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/dj-dance-floor.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-4",
+    "number": "ZONE 04",
+    "tag": "Hall",
+    "title": "Indoor Banquet Hall",
+    "desc": "Indoor hall with chandeliers, seating and buffet space.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/indoor-banquet-hall.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-5",
+    "number": "ZONE 05",
+    "tag": "Dining",
+    "title": "Buffet Counter",
+    "desc": "Indoor buffet counters and chandelier lighting.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/buffet-counter.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-6",
+    "number": "ZONE 06",
+    "tag": "Dining",
+    "title": "Outdoor Dining",
+    "desc": "Decorated dining table and chairs in the outdoor seating area.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/outdoor-dining.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-7",
+    "number": "ZONE 07",
+    "tag": "Seating",
+    "title": "Covered Seating",
+    "desc": "Covered seating beneath floral decorations and hanging lights.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/covered-seating.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-8",
+    "number": "ZONE 08",
+    "tag": "Garden",
+    "title": "Garden Area",
+    "desc": "Outdoor garden area with trees and evening lighting.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/garden-area.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-9",
+    "number": "ZONE 09",
+    "tag": "Garden",
+    "title": "Event Lawn",
+    "desc": "Open lawn with illuminated covered seating.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/event-lawn.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-10",
+    "number": "ZONE 10",
+    "tag": "Seating",
+    "title": "Lounge Seating",
+    "desc": "Indoor lounge with sofas and greenery backdrop.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/lounge-seating.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-11",
+    "number": "ZONE 11",
+    "tag": "Entrance",
+    "title": "Decorated Walkway",
+    "desc": "A covered walkway with floral arrangements and decorative lighting.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/decorated-walkway.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-12",
+    "number": "ZONE 12",
+    "tag": "Decor",
+    "title": "Floral Decor",
+    "desc": "Illuminated floral installation near the venue.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/floral-decor.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-13",
+    "number": "ZONE 13",
+    "tag": "Decor",
+    "title": "Overhead Lighting",
+    "desc": "Hanging flowers and decorative lighting above the outdoor space.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/overhead-lighting.jpg",
+    "featured": false
+  },
+  {
+    "id": "rudra-14",
+    "number": "ZONE 14",
+    "tag": "Seating",
+    "title": "Outdoor Canopy",
+    "desc": "Floral canopy and draped seating area.",
+    "cameraNote": "Rudra Farm House",
+    "image": "images/rudra-farm/outdoor-canopy.jpg",
+    "featured": false
+  }
+];
+
 
     function renderRajPalaceGallery() {
       const grid = document.getElementById('raj-palace-gallery-grid');
       if (!grid) return;
       grid.innerHTML = '';
 
-      rajPalaceStills.forEach((zone, index) => {
+      venueConfig.photos.forEach((zone, index) => {
         const card = document.createElement('div');
         card.className = `glass-3d tilt-card rounded-3xl overflow-hidden group cursor-pointer flex flex-col justify-between ${
           zone.featured ? 'md:col-span-2 lg:col-span-2' : ''
@@ -983,7 +1160,7 @@
           <div class="glass-glare"></div>
           <div class="relative ${zone.featured ? 'h-72 sm:h-96' : 'h-64 sm:h-72'} overflow-hidden">
             <img
-              src="${zone.image}"
+              src="${zone.image}" loading="lazy" decoding="async"
               alt="${zone.title}"
               class="w-full h-full object-cover editorial-grade animate-ken-burns"
             />
@@ -1016,7 +1193,8 @@
         card.addEventListener('click', () => {
           openArchiveLightbox({
             url: zone.image,
-            year: `THE RAJ PALACE • ${zone.number} (${zone.tag})`,
+            year: `${venueConfig.name.toUpperCase()} • ${zone.number} (${zone.tag})`,
+            isVenue: true,
             caption: zone.title,
             desc: zone.desc
           });
@@ -1037,21 +1215,53 @@
       targetDate: '2026-12-26T18:00:00+05:30'
     };
 
-    const venueConfig = defaultVenueConfig;
+    // Add further venue options here and in the dropdown above.
+    const venues = {
+      raj: {
+        ...defaultVenueConfig,
+        description: 'Explore The Raj Palace, from its entrance and main hall to the dining area and dance floor.',
+        photos: defaultRajPalaceStills,
+        hasMenu: false
+      },
+      rudra: {
+        name: 'Rudra Farm House',
+        address: 'Location details to be confirmed',
+        datetime: 'Schedule to be confirmed',
+        mapUrl: '',
+        description: 'Explore Rudra Farm House, including its event lawn, banquet hall, stage, dining spaces and DJ area.',
+        photos: rudraFarmStills,
+        hasMenu: true
+      }
+    };
+    let venueConfig = venues.raj;
 
     function syncVenueUI() {
-      document.getElementById('hero-venue-name').textContent = `🏛️ LIVE AT ${venueConfig.name.toUpperCase()}`;
+      document.getElementById('venue-heading').textContent = venueConfig.name.toUpperCase();
+      document.getElementById('venue-description').textContent = venueConfig.description;
       document.getElementById('card-venue-title').textContent = venueConfig.name.toUpperCase();
       document.getElementById('card-venue-time').textContent = venueConfig.datetime;
       document.getElementById('card-venue-address').textContent = venueConfig.address;
-      document.getElementById('venue-map-anchor').href = venueConfig.mapUrl || 'https://maps.google.com';
-
-      document.getElementById('ticket-venue-sub').textContent = `LIVE AT ${venueConfig.name.toUpperCase()}`;
-      document.getElementById('ticket-footer-venue').textContent = `${venueConfig.name} • 6:00 PM`;
+      const map = document.getElementById('venue-map-anchor');
+      map.hidden = !venueConfig.mapUrl;
+      if (venueConfig.mapUrl) map.href = venueConfig.mapUrl;
+      else map.removeAttribute('href');
+      document.getElementById('rudra-menu-card').hidden = !venueConfig.hasMenu;
     }
 
+    document.getElementById('venue-select').addEventListener('change', (event) => {
+      venueConfig = venues[event.target.value] || venues.raj;
+      syncVenueUI();
+      renderRajPalaceGallery();
+    });
+
+    const menuDialog = document.getElementById('rudra-menu-dialog');
+    document.getElementById('view-menu-btn').addEventListener('click', () => {
+      if (venueConfig.hasMenu) menuDialog.showModal();
+    });
+    document.getElementById('close-menu-btn').addEventListener('click', () => menuDialog.close());
+
     function tickCountdown() {
-      const targetMs = new Date(venueConfig.targetDate).getTime();
+      const targetMs = new Date(defaultVenueConfig.targetDate).getTime();
       const diff = Math.max(0, targetMs - Date.now());
       const d = Math.floor(diff / 86400000);
       const h = Math.floor((diff / 3600000) % 24);
@@ -1065,7 +1275,7 @@
     }
 
     // =========================================================
-    // 7. OLD FRESHERS ARCHIVES WALL (MULTI-PHOTO UPLOAD + LIGHTBOX)
+    // 7. OLD FRESHERS ARCHIVES WALL (READ-ONLY GALLERY + LIGHTBOX)
     // =========================================================
     // EDIT HERE: Archive photos. Set url to "images/archives/photo.jpg"; duplicate an object to add more.
     const starterArchives = [
@@ -1091,12 +1301,6 @@
             "id": 104,
             "url": "images/archives/dsc06216.jpg",
             "caption": "Stage Performance",
-            "year": "2025"
-      },
-      {
-            "id": 105,
-            "url": "images/archives/dsc06498.jpg",
-            "caption": "Freshers 2025 Audience",
             "year": "2025"
       },
       {
@@ -1171,7 +1375,7 @@
 
     function openArchiveLightbox(photo) {
       document.getElementById('lightbox-photo').src = photo.url;
-      document.getElementById('lightbox-batch').textContent = String(photo.year).includes('RAJ PALACE')
+      document.getElementById('lightbox-batch').textContent = photo.isVenue
         ? photo.year
         : `Freshers Archive • Batch of ${photo.year}`;
       document.getElementById('lightbox-title').textContent = photo.caption;
