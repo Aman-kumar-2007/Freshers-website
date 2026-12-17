@@ -675,25 +675,238 @@
 
   </div>
 
-  <dialog id="rudra-menu-dialog" aria-labelledby="rudra-menu-title" style="width:min(94vw,860px);max-height:90vh;margin:auto;padding:0;background:#0d0a10;color:#f5eedf;border:1px solid #b89b54;border-radius:20px;overflow:auto;box-shadow:0 24px 80px #000b">
-    <div class="sticky top-0 z-10 bg-obsidian border-b border-gold/30 p-4 sm:p-5 flex items-center justify-between flex-wrap gap-3">
-      <div><h2 id="rudra-menu-title" class="font-cinzel text-xl font-bold text-gold">Rudra Farm House — Silver Menu</h2>
-      <p class="text-xs text-ivory/70 mt-1">5 menu pages · Proposed catering menu</p></div>
-      <div class="flex gap-2 flex-wrap">
-        <a href="menu/rudra-silver-menu.pdf" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg border border-gold/50 text-gold-light text-xs font-bold">Open PDF ↗</a>
-        <button id="close-menu-btn" type="button" class="px-4 py-2 rounded-lg border border-gold/50 text-gold-light text-xs font-bold" aria-label="Close menu">Close</button>
+  <dialog id="rudra-menu-dialog" aria-labelledby="rudra-menu-title">
+    <div class="silver-menu-header">
+      <div>
+        <h2 id="rudra-menu-title">Rudra Farm House — Silver Menu</h2>
+        <p>Proposed catering menu · Final selections subject to confirmation</p>
+      </div>
+      <div class="silver-menu-actions">
+        <a href="menu/rudra-silver-menu.pdf" target="_blank" rel="noopener">Open PDF &#8599;</a>
+        <button id="close-menu-btn" type="button" aria-label="Close menu">Close</button>
       </div>
     </div>
-    <div class="p-3 sm:p-5 space-y-4">
-      <img src="menu/page-1.jpg" loading="lazy" alt="Silver Menu page 1 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
-      <img src="menu/page-2.jpg" loading="lazy" alt="Silver Menu page 2 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
-      <img src="menu/page-3.jpg" loading="lazy" alt="Silver Menu page 3 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
-      <img src="menu/page-4.jpg" loading="lazy" alt="Silver Menu page 4 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
-      <img src="menu/page-5.jpg" loading="lazy" alt="Silver Menu page 5 of 5" class="w-full h-auto rounded-lg border border-gold/20" />
-      
+    <div class="silver-menu-grid">
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Cold Station Counter</h3><span class="silver-menu-limit">Any 3</span></div>
+        <p class="silver-menu-note">Served chilled.</p>
+        <ul>
+          <li>Coke / Pepsi</li>
+          <li>Limca / Dew</li>
+          <li>Fanta / Mirinda</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Mocktails</h3></div>
+        
+        <ul>
+          <li>Blue Lagoon</li>
+          <li>Litchi Hawaiian</li>
+          <li>Peach Punch</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Mineral Water</h3></div>
+        <p class="silver-menu-note">Served chilled or at room temperature.</p>
+        <ul>
+          <li>Packed water bottles</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Cafeteria</h3></div>
+        
+        <ul>
+          <li>Espresso Coffee</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Live Soup Station</h3><span class="silver-menu-limit">Any 1</span></div>
+        
+        <ul>
+          <li>Cream of Tomato</li>
+          <li>Sweet Corn Soup</li>
+          <li>Hot &amp; Sour</li>
+          <li>Clear Soup</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Indian Fried Snacks</h3></div>
+        <p class="silver-menu-note">Served at the live snack station.</p>
+        <ul>
+          <li>Bombay Cutlet</li>
+          <li>Hara Bhara Kabab</li>
+          <li>Potli Samosa</li>
+          <li>French Fries</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Chinese Snacks</h3></div>
+        <p class="silver-menu-note">Served at the live snack station.</p>
+        <ul>
+          <li>Chilli Paneer Dry</li>
+          <li>Chilli Potato Dry</li>
+          <li>Chilli Gobi Dry</li>
+          <li>Veg Chilli Manchurian</li>
+          <li>Spring Rolls</li>
+          <li>Chilli Chaap</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Salad Counter</h3></div>
+        
+        <ul>
+          <li>Sprouted Salad</li>
+          <li>Vinegar Onion</li>
+          <li>Aloo Chaat with Mint Sauce</li>
+          <li>Russian Salad</li>
+          <li>Coleslaw Salad</li>
+          <li>Macaroni Salad</li>
+          <li>Sweet Corn Salad</li>
+          <li>Cream Cucumber Salad</li>
+          <li>Soaked Fresh Onions</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Accompaniments</h3></div>
+        
+        <ul>
+          <li>Achaar &amp; Papad</li>
+          <li>Red Dry Fruit Chutney</li>
+          <li>Mint Chutney</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Yoghurt Plaza</h3><span class="silver-menu-limit">Any 1</span></div>
+        
+        <ul>
+          <li>Mix Vegetable Raita</li>
+          <li>Dahi Bhalla</li>
+          <li>Pineapple Raita</li>
+          <li>Boiled Potato Mint Raita</li>
+          <li>Boondi Raita</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Main Course</h3><span class="silver-menu-limit">Any 5</span></div>
+        
+        <ul>
+          <li>Shahi Paneer / Butter Paneer / Paneer Pasanda / Paneer Lababdar</li>
+          <li>Dal Makhani / Dal Panch Mel / Dal Tadka</li>
+          <li>Chana Pindi / Chana Masala / Amritsari Chana</li>
+          <li>Mutter Mushroom / Mushroom Korma / Mushroom Masala</li>
+          <li>Mix Vegetables / Aloo Gobhi / Kurkuri Bhindi</li>
+          <li>Shahi Chaap / Masala Chaap / Dum Aloo</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Live Bread Station</h3></div>
+        
+        <ul>
+          <li>Plain Naan</li>
+          <li>Butter Naan</li>
+          <li>Baby Naan</li>
+          <li>Stuffed Naan</li>
+          <li>Tandoori Roti</li>
+          <li>Laccha Paratha</li>
+          <li>Missi Roti</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Basmati Rice</h3><span class="silver-menu-limit">Any 2</span></div>
+        
+        <ul>
+          <li>Steamed Rice / Mutter Pulao</li>
+          <li>Vegetable Pulao / Jeera Rice</li>
+          <li>Navratan Pulao / Vegetable Biryani</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Dessert Station</h3><span class="silver-menu-limit">Any 3</span></div>
+        
+        <ul>
+          <li>Filled Gulab Jamun</li>
+          <li>Jalebi Rabri / Malpua Rabri</li>
+          <li>Gajar Halwa / Moong Dal Halwa</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Ice Cream Station</h3></div>
+        
+        <ul>
+          <li>Vanilla</li>
+          <li>Strawberry</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Phere Live Station</h3></div>
+        
+        <ul>
+          <li>Coffee</li>
+          <li>Cold Drink</li>
+          <li>Mineral Water</li>
+          <li>Cookies</li>
+        </ul>
+      </section>
+      <section class="silver-menu-section">
+        <div class="silver-menu-heading"><h3>Extra Counters</h3><span class="silver-menu-limit">On demand</span></div>
+        <p class="silver-menu-note">Optional counters; not part of the confirmed menu.</p>
+        <ul>
+          <li>Chaat Counter: Golgappe, Bhalla Papri, Aloo Tikki, Pav Bhaji, Paneer Chilla</li>
+          <li>Fresh Fruit Counter</li>
+          <li>Punjabi Dhaba / Desi Rasoi</li>
+          <li>Sagar Ratna</li>
+          <li>Coffee Hut</li>
+          <li>Domino&#x27;s Pizza Counter</li>
+          <li>Ice Cream Parlour</li>
+          <li>Paan Counter (Famous Saharanpur Wale)</li>
+          <li>American Corn, Chuski, Popcorn</li>
+        </ul>
+      </section>
     </div>
   </dialog>
-  <style>#rudra-menu-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(5px)} [hidden]{display:none!important}</style>
+  <style>
+    #rudra-menu-dialog {
+      width: min(94vw, 920px); max-height: 90vh; max-height: 90dvh;
+      margin: auto; padding: 0; background: #0d0a10; color: #f5eedf;
+      border: 1px solid #b89b54; border-radius: 20px; overflow-y: auto;
+      overscroll-behavior: contain; box-shadow: 0 24px 80px #000b;
+    }
+    #rudra-menu-dialog::backdrop { background: rgba(0,0,0,.82); backdrop-filter: blur(5px); }
+    .silver-menu-header {
+      position: sticky; top: 0; z-index: 2; display: flex;
+      align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+      padding: 20px 24px; background: #0d0a10; border-bottom: 1px solid #6d5830;
+    }
+    #rudra-menu-title {
+      color: #e5c158; font-family: Cinzel, Georgia, serif; font-size: clamp(18px, 3vw, 24px);
+      font-weight: 700; line-height: 1.3; margin: 0;
+    }
+    .silver-menu-header p { color: #bdb5ad; font-size: 12px; line-height: 1.5; margin: 6px 0 0; }
+    .silver-menu-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .silver-menu-actions a, .silver-menu-actions button {
+      display: inline-block; background: transparent; border: 1px solid #8c7340; border-radius: 10px;
+      padding: 9px 14px; color: #fff3c4; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none;
+    }
+    .silver-menu-actions a:hover, .silver-menu-actions button:hover,
+    .silver-menu-actions a:focus-visible, .silver-menu-actions button:focus-visible {
+      background: #e5c158; color: #0d0a10;
+    }
+    .silver-menu-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; gap: 14px; padding: 20px; }
+    .silver-menu-section { min-width: 0; padding: 18px; border-radius: 14px; border: 1px solid #504229; background: #16121b; }
+    .silver-menu-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-content: space-between; margin-bottom: 12px; }
+    .silver-menu-heading h3 { font-family: Cinzel, Georgia, serif; color: #e5c158; font-weight: 700; font-size: 15px; line-height: 1.4; margin: 0; }
+    .silver-menu-limit { color: #fff3c4; border: 1px solid #786132; border-radius: 20px; padding: 3px 8px; font-size: 10px; white-space: nowrap; }
+    .silver-menu-note { color: #bdb5ad; font-size: 12px; margin: 0 0 8px; line-height: 1.5; }
+    .silver-menu-section ul { margin: 0; padding: 0; list-style: none; }
+    .silver-menu-section li { position: relative; padding: 7px 0 7px 14px; border-top: 1px solid #302919; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+    .silver-menu-section li::before { content: ""; position: absolute; left: 1px; top: 14px; width: 4px; height: 4px; border-radius: 50%; background: #e5c158; }
+    @media(max-width: 620px) {
+      .silver-menu-grid { grid-template-columns: minmax(0,1fr); padding: 12px; gap: 10px; }
+      .silver-menu-header { padding: 14px; }
+      .silver-menu-section { padding: 14px; }
+    }
+    [hidden] { display: none !important; }
+  </style>
 
   <!-- MODAL: HIGH-RES VENUE & ARCHIVE LIGHTBOX VIEWER -->
   <div id="archive-lightbox" class="hidden fixed inset-0 z-50 bg-black/92 backdrop-blur-xl flex items-center justify-center p-4" onclick="closeArchiveLightbox()">
